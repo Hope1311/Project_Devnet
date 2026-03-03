@@ -1,7 +1,7 @@
 Strongly Typed by HTML5 UP
 html5up.net | @ajlkn
 Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-
+HOPE IS HERE 
 
 This is Strongly Typed, a new site template with a minimal, semi-retro
 look (inspired by old instruction manuals) and, as you might guess from its
